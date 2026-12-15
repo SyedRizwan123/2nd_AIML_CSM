@@ -115,7 +115,7 @@ my_fun = squareandcube       #Here my fun is Object and squareand cube is functi
 print(my_fun(3))"""
 
 # Create an empty dictionary to store all users
-users = {}   #Key:Value {Syed123@gmail.com:Syed@123}
+"""users = {}   #Key:Value {Syed123@gmail.com:Syed@123}
 
 # 1. SIGN UP MODULE
 def signup():
@@ -161,4 +161,9 @@ def main():
         else:
             print(" Invalid choice, please try again.")
 # Run the program
-main()
+main()"""
+
+
+my_dict={"syed":"Rizzu"}
+key="syed"
+if 
